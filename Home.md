@@ -1,1 +1,1 @@
-I have no idea how to delete this page?!?!
+I have no idea how to delete this page?!?! Please use the README.md
